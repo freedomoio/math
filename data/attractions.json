@@ -1,0 +1,222 @@
+[
+  {
+    "id": 0,
+    "name": "飞跃地平线",
+    "zone": "探险岛",
+    "x": 85, "y": 20,
+    "duration": 8,
+    "popularity": 5,
+    "type": "immerse",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 1,
+    "name": "雷鸣山漂流",
+    "zone": "探险岛",
+    "x": 80, "y": 30,
+    "duration": 7,
+    "popularity": 4,
+    "type": "stimulate",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 2,
+    "name": "古迹探索营",
+    "zone": "探险岛",
+    "x": 90, "y": 35,
+    "duration": 15,
+    "popularity": 2,
+    "type": "interact",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 3,
+    "name": "创极速光轮",
+    "zone": "明日世界",
+    "x": 10, "y": 35,
+    "duration": 3,
+    "popularity": 5,
+    "type": "stimulate",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 4,
+    "name": "巴斯光年星际营救",
+    "zone": "明日世界",
+    "x": 15, "y": 40,
+    "duration": 7,
+    "popularity": 3,
+    "type": "interact",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 5,
+    "name": "喷气背包飞行器",
+    "zone": "明日世界",
+    "x": 12, "y": 30,
+    "duration": 5,
+    "popularity": 3,
+    "type": "stimulate",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 6,
+    "name": "七个小矮人矿山车",
+    "zone": "梦幻世界",
+    "x": 55, "y": 45,
+    "duration": 5,
+    "popularity": 5,
+    "type": "stimulate",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 7,
+    "name": "小熊维尼历险记",
+    "zone": "梦幻世界",
+    "x": 50, "y": 40,
+    "duration": 7,
+    "popularity": 4,
+    "type": "immerse",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 8,
+    "name": "爱丽丝梦游仙境迷宫",
+    "zone": "梦幻世界",
+    "x": 60, "y": 35,
+    "duration": 10,
+    "popularity": 2,
+    "type": "leisure",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 9,
+    "name": "加勒比海盗沉落宝藏",
+    "zone": "宝藏湾",
+    "x": 45, "y": 20,
+    "duration": 10,
+    "popularity": 5,
+    "type": "immerse",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 10,
+    "name": "船奇戏水滩",
+    "zone": "宝藏湾",
+    "x": 40, "y": 25,
+    "duration": 12,
+    "popularity": 2,
+    "type": "interact",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 11,
+    "name": "抱抱龙冲天赛车",
+    "zone": "玩具总动员",
+    "x": 35, "y": 55,
+    "duration": 3,
+    "popularity": 4,
+    "type": "stimulate",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 12,
+    "name": "胡迪牛仔嘉年华",
+    "zone": "玩具总动员",
+    "x": 30, "y": 50,
+    "duration": 6,
+    "popularity": 3,
+    "type": "interact",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 13,
+    "name": "小飞象",
+    "zone": "奇想花园",
+    "x": 20, "y": 15,
+    "duration": 5,
+    "popularity": 4,
+    "type": "leisure",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 14,
+    "name": "旋转木马",
+    "zone": "奇想花园",
+    "x": 25, "y": 10,
+    "duration": 5,
+    "popularity": 4,
+    "type": "leisure",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 15,
+    "name": "漫威英雄总部",
+    "zone": "奇想花园",
+    "x": 22, "y": 20,
+    "duration": 15,
+    "popularity": 3,
+    "type": "interact",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 16,
+    "name": "米奇大街拍照点",
+    "zone": "米奇大街",
+    "x": 50, "y": 5,
+    "duration": 10,
+    "popularity": 3,
+    "type": "interact",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 17,
+    "name": "M大街购物廊",
+    "zone": "米奇大街",
+    "x": 45, "y": 8,
+    "duration": 20,
+    "popularity": 2,
+    "type": "leisure",
+    "timed_show": false,
+    "show_time": null
+  },
+  {
+    "id": 18,
+    "name": "花车巡游",
+    "zone": "米奇大街",
+    "x": 50, "y": 15,
+    "duration": 20,
+    "popularity": 5,
+    "type": "leisure",
+    "timed_show": true,
+    "show_time": 210
+  },
+  {
+    "id": 19,
+    "name": "烟花表演",
+    "zone": "奇想花园",
+    "x": 30, "y": 25,
+    "duration": 30,
+    "popularity": 5,
+    "type": "leisure",
+    "timed_show": true,
+    "show_time": 480
+  }
+]
